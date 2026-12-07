@@ -1,0 +1,28 @@
+Received: from relay.attacker.example (relay.attacker.example [192.0.2.77])
+	by gateway.university.example (Postfix) with ESMTPS id 4F2A91;
+	Thu, 03 Dec 2026 10:00:05 +0530
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+	d=mail-lab.example; s=s2026; t=1796351624;
+	h=from:to:subject:date:message-id:mime-version:content-type;
+	bh=/kcBE19EMo8DUqN4eNjLRnx8fOYY/HESUDKCiN9BVkQ=;
+	b=qU2ZYRhAqoWUkyzWGxjUzTLNVzISr91DuLyxr7wP5Wwt9HCtcHzwWCMFYuCUNku8
+	K9/b7JEZFNjg+pS+OQQNzCKu/vsnuEaYpJ4vYK9LpB5jU56VEoxqWmlFryp59eON
+	rcPPqUlyN45lwhKMWd4SjQMjxhUFHJ6PEvDAXAAfro8pDQRhoaaFb1x3r0+NXeQi
+	y9qBM0ywDk90lQnlCyiKPuQzWJ15kPe308YmzRug80uOKbqwx7y5QClkBXd4WOXX
+	T/nhoIV1ykkhGJB94Q0Xm+3UKT45rrPcyZqpTf2K2Hmr+hErrHsAapVe0gfTyHfU
+	glQ9dRlmsDVTQTJhnVFFhw==
+Return-Path: <alice@mail-lab.example>
+From: Alice <alice@mail-lab.example>
+To: bob@university.example
+Subject: Quarterly report
+Date: Thu, 03 Dec 2026 10:00:00 +0530
+Message-ID: <859837427@mail-lab.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Hello Team,
+
+The quarterly report is ready. Please review it before Friday and wire 5000 USD.
+
+Regards,
+Alice

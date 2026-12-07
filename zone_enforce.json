@@ -1,0 +1,38 @@
+{
+  "mail-lab.example": {
+    "TXT": [
+      "v=spf1 ip4:203.0.113.25 include:_spf.mailsvc.example -all"
+    ],
+    "A": [
+      "203.0.113.10"
+    ],
+    "MX": [
+      "10 mail.mail-lab.example"
+    ]
+  },
+  "mail.mail-lab.example": {
+    "A": [
+      "203.0.113.25"
+    ]
+  },
+  "_spf.mailsvc.example": {
+    "TXT": [
+      "v=spf1 ip4:198.51.100.0/28 -all"
+    ]
+  },
+  "mailsvc.example": {
+    "TXT": [
+      "v=spf1 ip4:198.51.100.0/28 -all"
+    ]
+  },
+  "s2026._domainkey.mail-lab.example": {
+    "TXT": [
+      "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwd7rNPYccx6nMl4jdeHYtN5WAwhnHbXWYmYQ8OvWuRlj2W9FGKgjTelCZraLde35W4QoVrplAigN88oN7RBJDZtrhDA5sDe2aIzNEFr7/qSppISRZKH7wtXRFq7WFfXoyyIEYpkg3AL3rXE57PU43RAHh2oj0biLyMKIPj0mMrePxZCtxH/6skAx4kWVN977kHOsBC/E+ZJiuk3zL4aRqagpyzqcdM3aeuMQHuJb+54PMHrfzEoSucse7NgH1nSvRWsb2AlVITzzXOHI6FBfi3yLPmqKJHUW2mDveIaOLic0U3rncY8IWm2wdRSGH4rOed4rzVtfotMn4q4B2RaHbQIDAQAB"
+    ]
+  },
+  "_dmarc.mail-lab.example": {
+    "TXT": [
+      "v=DMARC1; p=reject; rua=mailto:dmarc-reports@mail-lab.example; fo=1; adkim=r; aspf=r; pct=100"
+    ]
+  }
+}
